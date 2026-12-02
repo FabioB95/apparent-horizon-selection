@@ -1,8 +1,8 @@
-# Enclosed volume, not area, selects the apparent horizon
+# The area does not select the apparent horizon
 
 Code and data for the paper
 
-> F. Buffoli, *Enclosed volume, not area, selects the apparent horizon: a variational principle and its Grover structure* (2026).
+> F. Buffoli, *The area does not select the apparent horizon: a Brill–Lindquist counterexample, an enclosure criterion and the limits of quantum search* (2026).
 
 An apparent horizon can be found without an initial guess as the global minimizer of
 `C_λ = −W + λ ∫ θ_(ℓ)² dA`, provided the weight `W` prefers the outermost MOTS.
@@ -19,7 +19,7 @@ from the data in `data/`. The figures are pgfplots/TikZ files written by `code/m
 ```
 code/    Python scripts (reference MOTS finder, grids, quantum simulations, oracle count, figures)
 data/    JSON outputs of the scripts, as used in the paper
-paper/   LaTeX source (ahsel.tex, refs.bib, colors.tex, figs/*.tex) and compiled PDF
+paper/   LaTeX source (main.tex, refs.bib, colors.tex, figs/*.tex), standalone figures (figures/), compiled PDF (main.pdf)
 ```
 
 ## Requirements
@@ -78,7 +78,7 @@ which equals `W = A/4` with λ rescaled by 4π.
 
 ```
 cd paper
-latexmk -pdf ahsel.tex
+latexmk -pdf main.tex
 ```
 
 ## License

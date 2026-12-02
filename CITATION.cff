@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
-title: "Enclosed volume, not area, selects the apparent horizon: code and data"
+title: "The area does not select the apparent horizon: code and data"
 authors:
   - family-names: Buffoli
     given-names: Fabio
@@ -11,7 +11,7 @@ license: MIT
 date-released: 2026-11-16
 preferred-citation:
   type: article
-  title: "Enclosed volume, not area, selects the apparent horizon: a variational principle and its Grover structure"
+  title: "The area does not select the apparent horizon: a Brill–Lindquist counterexample, an enclosure criterion and the limits of quantum search"
   authors:
     - family-names: Buffoli
       given-names: Fabio
